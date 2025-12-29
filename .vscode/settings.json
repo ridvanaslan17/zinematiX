@@ -1,0 +1,18 @@
+{
+    "dotnet.preferCSharpExtension": false,
+    "omnisharp.useMono": true,
+    "omnisharp.monoPath": "/opt/homebrew/bin/mono",
+    "omnisharp.useModernNet": false,
+    "omnisharp.loggingLevel": "debug",
+    "omnisharp.enableRoslynAnalyzers": false,
+    "omnisharp.enableEditorConfigSupport": false,
+    "omnisharp.enableAnalyzerSupport": false,
+    "omnisharp.path": "latest",
+    "editor.formatOnSave": false,
+    "[csharp]": {
+        "editor.defaultFormatter": "ms-dotnettools.csharp"
+    },
+    "terminal.integrated.env.osx": {
+        "MONO_GAC_PREFIX": "/opt/homebrew"
+    }
+}

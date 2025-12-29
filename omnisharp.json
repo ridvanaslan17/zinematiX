@@ -1,0 +1,24 @@
+{
+  "RootPath": ".",
+  "FormattingOptions": {
+    "OrganizeImportsOnFormat": false,
+    "NewLine": "\n"
+  },
+  "RoslynExtensionsOptions": {
+    "EnableAnalyzerSupport": false,
+    "EnableEditorConfigSupport": false,
+    "DocumentAnalysisTimeoutMs": 5000,
+    "DiagnosticWorkersThreadCount": 1
+  },
+  "Sdk": {
+    "Version": "4.5",
+    "IncludePrereleases": true
+  },
+  "FileOptions": {
+    "SystemExcludeSearchPatterns": [
+      "**/node_modules/**",
+      "**/bin/**",
+      "**/obj/**"
+    ]
+  }
+}

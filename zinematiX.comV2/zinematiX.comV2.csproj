@@ -1,0 +1,344 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{AC62216F-93A6-40E0-B17D-075F961F839F}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>zinematiX.comV2</RootNamespace>
+    <AssemblyName>zinematiX.comV2</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Film\filmOyuncuListesiTemplate.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Film\filmOyuncuListesiTemplate.Designer.cs">
+      <DependentUpon>filmOyuncuListesiTemplate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Film\filmTemplate.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Film\filmTemplate.Designer.cs">
+      <DependentUpon>filmTemplate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Film\filmYonetmenListesiTemplate.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Film\filmYonetmenListesiTemplate.Designer.cs">
+      <DependentUpon>filmYonetmenListesiTemplate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Film\frmFilmDuzenlemeEkrani.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Film\frmFilmDuzenlemeEkrani.Designer.cs">
+      <DependentUpon>frmFilmDuzenlemeEkrani.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Film\frmFilmKayitEkrani.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Film\frmFilmKayitEkrani.Designer.cs">
+      <DependentUpon>frmFilmKayitEkrani.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Film\frmFilmListeEkrani.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Film\frmFilmListeEkrani.Designer.cs">
+      <DependentUpon>frmFilmListeEkrani.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmLoginEkrani.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLoginEkrani.Designer.cs">
+      <DependentUpon>frmLoginEkrani.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmProgramAnaEkrani.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmProgramAnaEkrani.Designer.cs">
+      <DependentUpon>frmProgramAnaEkrani.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Oyuncu\frmOyuncuDuzenlemeEkrani.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Oyuncu\frmOyuncuDuzenlemeEkrani.Designer.cs">
+      <DependentUpon>frmOyuncuDuzenlemeEkrani.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Oyuncu\frmOyuncuKayitEkrani.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Oyuncu\frmOyuncuKayitEkrani.Designer.cs">
+      <DependentUpon>frmOyuncuKayitEkrani.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Oyuncu\frmOyuncuListeEkrani.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Oyuncu\frmOyuncuListeEkrani.Designer.cs">
+      <DependentUpon>frmOyuncuListeEkrani.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Oyuncu\oyuncuTemplate.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Oyuncu\oyuncuTemplate.Designer.cs">
+      <DependentUpon>oyuncuTemplate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Salon\frmSalonIslemEkrani.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Salon\frmSalonIslemEkrani.Designer.cs">
+      <DependentUpon>frmSalonIslemEkrani.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Salon\salonTemplate.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Salon\salonTemplate.Designer.cs">
+      <DependentUpon>salonTemplate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Yonetmen\frmYonetmenDuzenlemeEkrani.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Yonetmen\frmYonetmenDuzenlemeEkrani.Designer.cs">
+      <DependentUpon>frmYonetmenDuzenlemeEkrani.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Yonetmen\frmYonetmenKayitEkrani.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Yonetmen\frmYonetmenKayitEkrani.Designer.cs">
+      <DependentUpon>frmYonetmenKayitEkrani.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Yonetmen\frmYonetmenListeEkrani.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Yonetmen\frmYonetmenListeEkrani.Designer.cs">
+      <DependentUpon>frmYonetmenListeEkrani.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Yonetmen\yonetmenTemplate.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Yonetmen\yonetmenTemplate.Designer.cs">
+      <DependentUpon>yonetmenTemplate.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Film\filmOyuncuListesiTemplate.resx">
+      <DependentUpon>filmOyuncuListesiTemplate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Film\filmTemplate.resx">
+      <DependentUpon>filmTemplate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Film\filmYonetmenListesiTemplate.resx">
+      <DependentUpon>filmYonetmenListesiTemplate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Film\frmFilmDuzenlemeEkrani.resx">
+      <DependentUpon>frmFilmDuzenlemeEkrani.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Film\frmFilmKayitEkrani.resx">
+      <DependentUpon>frmFilmKayitEkrani.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Film\frmFilmListeEkrani.resx">
+      <DependentUpon>frmFilmListeEkrani.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmLoginEkrani.resx">
+      <DependentUpon>frmLoginEkrani.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmProgramAnaEkrani.resx">
+      <DependentUpon>frmProgramAnaEkrani.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Oyuncu\frmOyuncuDuzenlemeEkrani.resx">
+      <DependentUpon>frmOyuncuDuzenlemeEkrani.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Oyuncu\frmOyuncuKayitEkrani.resx">
+      <DependentUpon>frmOyuncuKayitEkrani.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Oyuncu\frmOyuncuListeEkrani.resx">
+      <DependentUpon>frmOyuncuListeEkrani.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Oyuncu\oyuncuTemplate.resx">
+      <DependentUpon>oyuncuTemplate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Salon\frmSalonIslemEkrani.resx">
+      <DependentUpon>frmSalonIslemEkrani.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Salon\salonTemplate.resx">
+      <DependentUpon>salonTemplate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Yonetmen\frmYonetmenDuzenlemeEkrani.resx">
+      <DependentUpon>frmYonetmenDuzenlemeEkrani.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Yonetmen\frmYonetmenKayitEkrani.resx">
+      <DependentUpon>frmYonetmenKayitEkrani.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Yonetmen\frmYonetmenListeEkrani.resx">
+      <DependentUpon>frmYonetmenListeEkrani.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Yonetmen\yonetmenTemplate.resx">
+      <DependentUpon>yonetmenTemplate.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Login.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Hide.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Show.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Change.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Added.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\NoPhoto.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Male.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\MaleHover.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Female.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\FemaleHover.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Down.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Up.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\User.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Update.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\deleteHover.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\UpdateHover.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DELETE.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Search.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Record.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\RecordHover.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\userResult.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Edit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Hall.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\HalList.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Menu.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Horror.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Action.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Selected.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Original.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Turkish.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Subtittle.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Control.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\MovieList.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

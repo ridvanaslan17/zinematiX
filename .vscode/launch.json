@@ -1,0 +1,16 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": ".NET Framework Launch (console)",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build",
+            "program": "${workspaceFolder}/zinematiX.comV2/bin/Debug/zinematiX.comV2.exe",
+            "args": [],
+            "cwd": "${workspaceFolder}/zinematiX.comV2/bin/Debug",
+            "stopAtEntry": false,
+            "console": "integratedTerminal"
+        }
+    ]
+}
